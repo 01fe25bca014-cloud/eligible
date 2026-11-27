@@ -8,7 +8,7 @@ def check_eligible (days):
 if __name__ == "__main__":
     name=sys.argv[1]
     product=sys.argv[2]
-    days=sys.argv[3]
+    days=int(sys.argv[3])
 
     result =check_eligible(days)
 
