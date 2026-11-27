@@ -1,3 +1,4 @@
+import sys
 def check_eligible (days):
     if days <= 7 and days > 0:
         return "eligible"
@@ -5,9 +6,9 @@ def check_eligible (days):
         return "not eligible"
     
 if __name__ == "__main__":
-    name=input("Enter name:")
-    product=input("enter product name:")
-    days=int(input("enter number of days"))
+    name=sys.argv[1]
+    product=sys.argv[2]
+    days=sys.argv[3]
 
     result =check_eligible(days)
 
